@@ -1,0 +1,6 @@
+Usuário criado: {
+  nome: 'Hora do QA - Gudrun',
+  email: 'Coralie99@yahoo.com',
+  password: 'SA9HflBbe8',
+  id: 'ASDpPmdFBXALSZtU'
+}

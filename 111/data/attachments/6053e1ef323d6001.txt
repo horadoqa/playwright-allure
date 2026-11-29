@@ -1,6 +1,0 @@
-Usuário criado: {
-  nome: 'Hora do QA - Manuel',
-  email: 'Annamarie11@yahoo.com',
-  password: 'TnWhnyD0cW',
-  id: '8elqhVm8WOVsxadY'
-}
