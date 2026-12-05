@@ -1,0 +1,6 @@
+Usuário criado: {
+  nome: 'Hora do QA - Bethany',
+  email: 'John.Blanda54@hotmail.com',
+  password: 'VvqP9JOVRw',
+  id: 'dm3Drrpt2ZC4Pduu'
+}
