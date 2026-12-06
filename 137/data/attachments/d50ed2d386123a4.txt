@@ -1,0 +1,6 @@
+Usuário criado: {
+  nome: 'Hora do QA - Marisa',
+  email: 'Reynold31@gmail.com',
+  password: '1CSUjMcY3K',
+  id: '2oPnfejLuGrB6kVQ'
+}
