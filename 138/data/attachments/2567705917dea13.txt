@@ -1,0 +1,1 @@
+{ message: 'Cadastro realizado com sucesso', _id: 'kcj7jWTj4tzu6lri' }
