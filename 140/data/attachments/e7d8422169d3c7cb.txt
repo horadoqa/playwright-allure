@@ -1,0 +1,6 @@
+Usuário criado: {
+  nome: 'Hora do QA - Alivia',
+  email: 'Kurtis_Fadel81@gmail.com',
+  password: 'QDqCFruAsK',
+  id: 'gqs4SM8jnj2327UO'
+}
