@@ -1,0 +1,6 @@
+Usuário criado: {
+  nome: 'Hora do QA - Marianne',
+  email: 'Kristen_Raynor51@hotmail.com',
+  password: 'B2BUGwiCTm',
+  id: 'miEtdR3ZmgY9lbQs'
+}
