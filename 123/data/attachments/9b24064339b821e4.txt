@@ -1,6 +1,0 @@
-Usuário criado: {
-  nome: 'Hora do QA - Delores',
-  email: 'Markus52@hotmail.com',
-  password: '3Kzg7OqPzj',
-  id: '0aSIHb6sFGGXVrZR'
-}
