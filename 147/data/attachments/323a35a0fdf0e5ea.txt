@@ -1,0 +1,6 @@
+Usuário criado: {
+  nome: 'Hora do QA - Lucille',
+  email: 'Velva69@yahoo.com',
+  password: 'shlondCFMR',
+  id: 'tYuLuToh9hxbdeMn'
+}
