@@ -1,0 +1,6 @@
+Usuário criado: {
+  nome: 'Hora do QA - Howard',
+  email: 'Gina16@hotmail.com',
+  password: 'XUTVUIX3SZ',
+  id: 'GFNi8LAhtMlSFj8X'
+}

@@ -1,6 +1,0 @@
-Usuário criado: {
-  nome: 'Hora do QA - Gayle',
-  email: 'Beau42@yahoo.com',
-  password: '2AvTuwNmGw',
-  id: 'pqiP4KjQmHsVwOJx'
-}
