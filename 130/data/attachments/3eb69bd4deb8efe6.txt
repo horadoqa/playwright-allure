@@ -1,6 +1,0 @@
-Usuário criado: {
-  nome: 'Hora do QA - Mike',
-  email: 'Courtney_Macejkovic59@hotmail.com',
-  password: 'iVFEydpmZP',
-  id: 'D4dqPsFb62Vml90r'
-}
