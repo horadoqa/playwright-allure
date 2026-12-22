@@ -1,0 +1,6 @@
+Usuário criado: {
+  nome: 'Hora do QA - Everett',
+  email: 'David78@hotmail.com',
+  password: 'z2oU6zQmZL',
+  id: '2596vyLCPWj4Bv0u'
+}
