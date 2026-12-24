@@ -1,0 +1,6 @@
+Usuário criado: {
+  nome: 'Hora do QA - Bobby',
+  email: 'Alberta_Kassulke@yahoo.com',
+  password: 'A8zsN8hyiS',
+  id: 'buQeYCkz8zb9UY8G'
+}
