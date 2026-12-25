@@ -1,6 +1,0 @@
-Usuário criado: {
-  nome: 'Hora do QA - Rosina',
-  email: 'Tiffany_Quitzon@gmail.com',
-  password: 'wWapO5gAHs',
-  id: 'ORf1WAfpr5xrVnV7'
-}
