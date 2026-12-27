@@ -1,0 +1,6 @@
+Usuário criado: {
+  nome: 'Hora do QA - Sylvester',
+  email: 'Ethel_Wehner@hotmail.com',
+  password: '00xVzbOsSq',
+  id: 'TuRTUjpHXmezP0ce'
+}
