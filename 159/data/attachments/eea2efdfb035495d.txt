@@ -1,0 +1,6 @@
+Usuário criado: {
+  nome: 'Hora do QA - Lemuel',
+  email: 'Katelin78@yahoo.com',
+  password: 'yosQpOJOWw',
+  id: 'JnRzJZ6IDuWcwuVL'
+}
