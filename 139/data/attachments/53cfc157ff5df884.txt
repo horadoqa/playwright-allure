@@ -1,6 +1,0 @@
-Usuário criado: {
-  nome: 'Hora do QA - Ola',
-  email: 'Dolly25@gmail.com',
-  password: 'SmXDpaNL0W',
-  id: '8kQ1cqdy8IpfyCaT'
-}
