@@ -1,0 +1,6 @@
+Usuário criado: {
+  nome: 'Hora do QA - Hipolito',
+  email: 'Clement.Shields@hotmail.com',
+  password: 'PQ3hGEMTYM',
+  id: 'gMv9sbXGXjinmODK'
+}
