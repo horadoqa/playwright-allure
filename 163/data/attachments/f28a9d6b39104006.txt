@@ -1,0 +1,6 @@
+Usuário criado: {
+  nome: 'Hora do QA - Lana',
+  email: 'Eunice.Oberbrunner40@hotmail.com',
+  password: '9m4popOC1f',
+  id: 'tpHBc7ZK4mGS9eBs'
+}
