@@ -1,0 +1,6 @@
+Usuário criado: {
+  nome: 'Hora do QA - Theo',
+  email: 'Ray82@gmail.com',
+  password: 'mhhfRH8PjU',
+  id: 'uNA7EaMv0dxPtLnI'
+}

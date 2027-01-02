@@ -1,6 +1,0 @@
-Usuário criado: {
-  nome: 'Hora do QA - Archie',
-  email: 'Percy29@yahoo.com',
-  password: 'uCX1n5T4MU',
-  id: 'JpuQkCzinkCwerD1'
-}
